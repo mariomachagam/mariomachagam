@@ -1,16 +1,28 @@
-## Hi there 👋
+# Mario Machado — Desarrollador junior backend Java
 
-<!--
-**mariomachagam/mariomachagam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desarrollador junior backend con formación en Desarrollo de Aplicaciones Multiplataforma (DAM, 2024-2026) y experiencia en prácticas en NTT DATA Granada, en un proyecto para AENA, trabajando con APIs REST, Spring Boot y Maven.
 
-Here are some ideas to get you started:
+## Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java
+- Spring Boot
+- SQL
+- Git
+
+## Proyectos destacados
+
+- [CRUDClinica](https://github.com/mariomachagam/CRUDClinica): aplicación CRUD de gestión clínica con Java 21, Spring Boot, JPA, Thymeleaf y MySQL.
+- [CRUDconcesionario](https://github.com/mariomachagam/CRUDconcesionario): aplicación CRUD de gestión de concesionario con Java 21, Spring Boot, JPA, Thymeleaf y MySQL.
+
+## Contacto
+
+- Granada, España — disponible para trabajar en remoto en España.
+- Disponibilidad inmediata.
+- [LinkedIn](https://www.linkedin.com/in/mario-machado-gamez-66b475162/)
+
+
+
+
+
+
+
